@@ -1,3 +1,3 @@
-# Belajar_Kolaboarasi_Git
+# Belajar_Kolaborasi_Git
 
-1. Setup
+Muhammad Akrom - Purworejo
